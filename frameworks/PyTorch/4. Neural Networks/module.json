@@ -1,0 +1,54 @@
+{
+  "module": 4,
+  "title": "Neural Networks",
+  "path": "Core Workflow",
+  "prerequisites": ["3. Autograd"],
+  "nodes_taught": [
+    "torch.nn.Module",
+    "nn.Module.__init__",
+    "nn.Module.forward",
+    "model.named_parameters()",
+    "model.parameters()",
+    "nn.Parameter",
+    "nn.Linear",
+    "nn.ReLU",
+    "nn.Sigmoid",
+    "nn.Tanh",
+    "nn.GELU",
+    "nn.LeakyReLU",
+    "torch.nn.functional (F)",
+    "nn.Sequential",
+    "nn.Dropout",
+    "nn.BatchNorm1d",
+    "nn.BatchNorm2d",
+    "nn.LayerNorm",
+    "nn.MSELoss",
+    "nn.L1Loss",
+    "nn.BCEWithLogitsLoss",
+    "nn.CrossEntropyLoss",
+    "nn.NLLLoss",
+    "model.train()",
+    "model.eval()"
+  ],
+  "sections": [
+    {"id": "4.1", "title": "nn.Module — The Base Class", "concepts": ["subclassing", "forward method", "parameter registration"]},
+    {"id": "4.2", "title": "Inspecting a Model", "concepts": ["named_parameters", "numel", "parameter count"]},
+    {"id": "4.3", "title": "nn.Parameter", "concepts": ["learnable tensor", "optimizer inclusion"]},
+    {"id": "4.4", "title": "nn.Linear", "concepts": ["weight shape", "bias", "batch processing"]},
+    {"id": "4.5", "title": "Activation Functions", "concepts": ["ReLU", "Sigmoid", "Tanh", "GELU", "functional API"]},
+    {"id": "4.6", "title": "nn.Sequential", "concepts": ["chaining layers", "when to use vs custom module"]},
+    {"id": "4.7", "title": "Dropout", "concepts": ["p parameter", "train vs eval behavior", "scaling"]},
+    {"id": "4.8", "title": "BatchNorm and LayerNorm", "concepts": ["BatchNorm1d", "LayerNorm", "when to use each"]},
+    {"id": "4.9", "title": "Loss Functions", "concepts": ["MSELoss", "CrossEntropyLoss", "BCEWithLogitsLoss", "logits vs probabilities"]},
+    {"id": "4.10", "title": "train() and eval()", "concepts": ["mode switching", "dropout behavior", "inference pattern"]},
+    {"id": "4.11", "title": "Complete Example — Two-Layer Classifier", "concepts": ["full architecture", "parameter count"]}
+  ],
+  "knowledge_check": {
+    "questions": 5,
+    "problems": 4
+  },
+  "links_to": [
+    "../5. Data Pipeline/README.md",
+    "../6. Training Loop/README.md"
+  ]
+}

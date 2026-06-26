@@ -1,0 +1,37 @@
+{
+  "module": 7,
+  "title": "Computer Vision",
+  "path": "Computer Vision",
+  "prerequisites": ["5. Data Pipeline", "6. Training Loop"],
+  "nodes_taught": [
+    "nn.Conv2d",
+    "nn.Conv1d",
+    "nn.MaxPool2d",
+    "nn.AvgPool2d",
+    "nn.AdaptiveAvgPool2d",
+    "nn.Flatten",
+    "nn.BatchNorm2d",
+    "CNN architecture pattern (Conv→BN→ReLU→Pool)",
+    "Residual connections (skip connections)",
+    "ResBlock pattern",
+    "torchvision.datasets.FashionMNIST",
+    "torchvision.datasets.CIFAR10"
+  ],
+  "sections": [
+    {"id": "7.1", "title": "Why Convolutions?", "concepts": ["local connectivity", "weight sharing", "translation invariance"]},
+    {"id": "7.2", "title": "nn.Conv2d", "concepts": ["in_channels", "out_channels", "kernel_size", "stride", "padding", "output size formula"]},
+    {"id": "7.3", "title": "MaxPool2d and AdaptiveAvgPool2d", "concepts": ["spatial downsampling", "global average pooling"]},
+    {"id": "7.4", "title": "nn.Flatten", "concepts": ["spatial to vector transition"]},
+    {"id": "7.5", "title": "Building a Complete CNN", "concepts": ["feature extractor", "classifier head", "combined architecture"]},
+    {"id": "7.6", "title": "Training on FashionMNIST", "concepts": ["end-to-end CNN training", "test accuracy"]},
+    {"id": "7.7", "title": "BatchNorm in CNNs", "concepts": ["BatchNorm2d", "placement", "effect on training"]},
+    {"id": "7.8", "title": "Residual Connections", "concepts": ["skip connection", "ResBlock", "why residuals work"]}
+  ],
+  "knowledge_check": {
+    "questions": 5,
+    "problems": 4
+  },
+  "links_to": [
+    "../8. Transfer Learning/README.md"
+  ]
+}

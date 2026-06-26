@@ -1,0 +1,58 @@
+{
+  "module": 1,
+  "title": "Quick Start",
+  "path": "Core Workflow",
+  "prerequisites": [],
+  "nodes_taught": [
+    "installation",
+    "torch.device",
+    "torch.Tensor (introduction)",
+    "torch.nn.Module (introduction)",
+    "torch.nn.Linear (introduction)",
+    "torch.nn.MSELoss (introduction)",
+    "torch.optim.SGD (introduction)",
+    "training loop (introduction)"
+  ],
+  "sections": [
+    {
+      "id": "1.1",
+      "title": "Installation",
+      "concepts": ["pip install torch", "CUDA", "MPS", "torch.__version__"]
+    },
+    {
+      "id": "1.2",
+      "title": "Picking Your Device",
+      "concepts": ["torch.cuda.is_available", "torch.backends.mps.is_available", "device string"]
+    },
+    {
+      "id": "1.3",
+      "title": "Your First Tensor",
+      "concepts": ["torch.zeros", "torch.tensor", "Tensor.shape", "Tensor.dtype"]
+    },
+    {
+      "id": "1.4",
+      "title": "Your First Neural Network",
+      "concepts": ["nn.Module", "nn.Linear", "nn.ReLU", "forward method", "__init__"]
+    },
+    {
+      "id": "1.5",
+      "title": "Your First Complete Training Run",
+      "concepts": [
+        "nn.MSELoss",
+        "torch.optim.SGD",
+        "model.train()",
+        "optimizer.zero_grad()",
+        "loss.backward()",
+        "optimizer.step()"
+      ]
+    }
+  ],
+  "knowledge_check": {
+    "questions": 4,
+    "problems": 4
+  },
+  "links_to": [
+    "../2. Tensors/README.md",
+    "../4. Neural Networks/README.md"
+  ]
+}

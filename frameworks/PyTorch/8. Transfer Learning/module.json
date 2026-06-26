@@ -1,0 +1,35 @@
+{
+  "module": 8,
+  "title": "Transfer Learning",
+  "path": "Computer Vision",
+  "prerequisites": ["7. Computer Vision"],
+  "nodes_taught": [
+    "torchvision.models",
+    "torchvision.models.resnet18/50",
+    "torchvision.models.efficientnet_b0",
+    "torchvision.models.vit_b_16",
+    "model weights (ResNet50_Weights, etc.)",
+    "param.requires_grad = False (freezing)",
+    "Feature extraction strategy",
+    "Fine-tuning strategy",
+    "filter(lambda p: p.requires_grad, model.parameters())",
+    "ImageNet normalization",
+    "datasets.ImageFolder (review)"
+  ],
+  "sections": [
+    {"id": "8.1", "title": "What Is Transfer Learning?", "concepts": ["feature transfer", "ImageNet pretraining", "feature extraction vs fine-tuning"]},
+    {"id": "8.2", "title": "Loading a Pre-trained Model", "concepts": ["torchvision.models", "weights argument"]},
+    {"id": "8.3", "title": "Feature Extraction", "concepts": ["freeze all params", "replace final layer", "optimizer with filtered params"]},
+    {"id": "8.4", "title": "Fine-Tuning", "concepts": ["two-phase training", "small learning rate", "unfreeze backbone"]},
+    {"id": "8.5", "title": "Complete Transfer Learning Example", "concepts": ["efficientnet_b0", "ImageNet transforms", "ImageFolder"]},
+    {"id": "8.6", "title": "Inspecting and Modifying Architectures", "concepts": ["model.fc", "custom classifier head"]},
+    {"id": "8.7", "title": "Choosing Which Layers to Freeze", "concepts": ["data size vs similarity heuristic table"]}
+  ],
+  "knowledge_check": {
+    "questions": 5,
+    "problems": 4
+  },
+  "links_to": [
+    "../11. Production/README.md"
+  ]
+}

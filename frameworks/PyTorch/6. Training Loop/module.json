@@ -1,0 +1,45 @@
+{
+  "module": 6,
+  "title": "Training Loop",
+  "path": "Core Workflow (convergence point)",
+  "prerequisites": ["4. Neural Networks", "5. Data Pipeline"],
+  "nodes_taught": [
+    "Five-step training loop (forward, loss, zero_grad, backward, step)",
+    "torch.optim.SGD",
+    "torch.optim.Adam",
+    "torch.optim.AdamW",
+    "optimizer.zero_grad()",
+    "optimizer.step()",
+    "torch.optim.lr_scheduler.StepLR",
+    "torch.optim.lr_scheduler.CosineAnnealingLR",
+    "torch.optim.lr_scheduler.OneCycleLR",
+    "scheduler.step()",
+    "Validation loop pattern",
+    "model.eval() + torch.no_grad()",
+    "torch.save",
+    "torch.load",
+    "model.state_dict()",
+    "model.load_state_dict()",
+    "optimizer.state_dict()",
+    "Checkpoint saving/resuming",
+    "torch.nn.utils.clip_grad_norm_"
+  ],
+  "sections": [
+    {"id": "6.1", "title": "The Five-Step Training Loop", "concepts": ["forward", "loss", "zero_grad", "backward", "optimizer.step"]},
+    {"id": "6.2", "title": "Optimizers", "concepts": ["SGD", "momentum", "Adam", "AdamW", "weight_decay"]},
+    {"id": "6.3", "title": "Learning Rate Schedulers", "concepts": ["StepLR", "CosineAnnealingLR", "OneCycleLR", "scheduler placement"]},
+    {"id": "6.4", "title": "Validation Loop", "concepts": ["model.eval()", "no_grad", "accuracy computation"]},
+    {"id": "6.5", "title": "Complete Training + Validation Script", "concepts": ["combined loop", "device handling", "reporting"]},
+    {"id": "6.6", "title": "Saving and Loading Models", "concepts": ["state_dict", "torch.save/load", "full checkpoint", "map_location"]},
+    {"id": "6.7", "title": "Gradient Clipping", "concepts": ["clip_grad_norm_", "exploding gradients"]}
+  ],
+  "knowledge_check": {
+    "questions": 5,
+    "problems": 4
+  },
+  "links_to": [
+    "../7. Computer Vision/README.md",
+    "../9. Sequence Models and NLP/README.md",
+    "../11. Production/README.md"
+  ]
+}

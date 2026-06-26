@@ -1,0 +1,39 @@
+{
+  "module": 10,
+  "title": "Transformers",
+  "path": "NLP & Sequence Models",
+  "prerequisites": ["9. Sequence Models and NLP"],
+  "nodes_taught": [
+    "Scaled dot-product attention (manual)",
+    "nn.MultiheadAttention",
+    "attn_mask (causal mask)",
+    "src_key_padding_mask",
+    "nn.TransformerEncoderLayer",
+    "nn.TransformerEncoder",
+    "nn.TransformerDecoderLayer",
+    "nn.TransformerDecoder",
+    "nn.Transformer.generate_square_subsequent_mask",
+    "Positional Encoding (sinusoidal)",
+    "register_buffer",
+    "Pre-LN vs Post-LN (norm_first)",
+    "Transformer classifier pattern ([CLS] token)",
+    "Transformer language model pattern (causal)"
+  ],
+  "sections": [
+    {"id": "10.1", "title": "Why Transformers?", "concepts": ["parallelism", "long-range dependencies", "self-attention"]},
+    {"id": "10.2", "title": "Scaled Dot-Product Attention", "concepts": ["Q, K, V", "softmax", "sqrt(d_k) scaling", "attention weights"]},
+    {"id": "10.3", "title": "nn.MultiheadAttention", "concepts": ["embed_dim", "num_heads", "batch_first", "causal mask"]},
+    {"id": "10.4", "title": "nn.TransformerEncoderLayer", "concepts": ["d_model", "nhead", "dim_feedforward", "norm_first", "Pre-LN"]},
+    {"id": "10.5", "title": "nn.TransformerEncoder", "concepts": ["num_layers", "final LayerNorm"]},
+    {"id": "10.6", "title": "Positional Encoding", "concepts": ["sinusoidal", "register_buffer", "why needed"]},
+    {"id": "10.7", "title": "Transformer Text Classifier", "concepts": ["CLS token pooling", "padding_mask", "full architecture"]},
+    {"id": "10.8", "title": "Transformer Language Model", "concepts": ["TransformerDecoder", "causal mask", "lm_head", "autoregressive generation"]}
+  ],
+  "knowledge_check": {
+    "questions": 5,
+    "problems": 4
+  },
+  "links_to": [
+    "../11. Production/README.md"
+  ]
+}

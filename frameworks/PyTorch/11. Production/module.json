@@ -1,0 +1,41 @@
+{
+  "module": 11,
+  "title": "Production",
+  "path": "Production & Scale",
+  "prerequisites": ["6. Training Loop", "8. Transfer Learning"],
+  "nodes_taught": [
+    "torch.compile",
+    "torch.compile modes (default, reduce-overhead, max-autotune)",
+    "torch.cuda.amp.autocast",
+    "torch.cuda.amp.GradScaler",
+    "GradScaler.scale / .step / .update / .unscale_",
+    "torch.distributed.init_process_group",
+    "torch.nn.parallel.DistributedDataParallel",
+    "torch.utils.data.distributed.DistributedSampler",
+    "torchrun",
+    "torch.utils.tensorboard.SummaryWriter",
+    "SummaryWriter.add_scalar",
+    "SummaryWriter.add_graph",
+    "torch.onnx.export",
+    "ONNX Runtime (ort.InferenceSession)",
+    "torch.jit.trace",
+    "torch.jit.script",
+    "torch.profiler.profile",
+    "ProfilerActivity"
+  ],
+  "sections": [
+    {"id": "11.1", "title": "torch.compile", "concepts": ["one-liner compile", "modes", "TorchInductor", "speed-up"]},
+    {"id": "11.2", "title": "Mixed Precision (AMP)", "concepts": ["autocast", "GradScaler", "float16", "loss scaling"]},
+    {"id": "11.3", "title": "Distributed Data Parallel", "concepts": ["DDP", "nccl backend", "DistributedSampler", "torchrun", "set_epoch"]},
+    {"id": "11.4", "title": "Experiment Tracking", "concepts": ["TensorBoard", "SummaryWriter", "Weights & Biases", "wandb"]},
+    {"id": "11.5", "title": "ONNX Export", "concepts": ["torch.onnx.export", "dynamic axes", "opset version", "ONNX Runtime"]},
+    {"id": "11.6", "title": "TorchScript", "concepts": ["torch.jit.trace vs script", "model.pt", "Python-free inference"]},
+    {"id": "11.7", "title": "Performance Profiling", "concepts": ["torch.profiler", "ProfilerActivity", "chrome trace"]},
+    {"id": "11.8", "title": "Production Training Template", "concepts": ["compile + AMP + clip + checkpoint combined"]}
+  ],
+  "knowledge_check": {
+    "questions": 5,
+    "problems": 4
+  },
+  "links_to": []
+}

@@ -1,0 +1,38 @@
+{
+  "module": 3,
+  "title": "Autograd",
+  "path": "Core Workflow",
+  "prerequisites": ["2. Tensors"],
+  "nodes_taught": [
+    "requires_grad",
+    "computational graph (DAG)",
+    "grad_fn",
+    "Tensor.backward()",
+    "Tensor.grad",
+    "Tensor.detach()",
+    "Tensor.item()",
+    "torch.no_grad()",
+    "torch.inference_mode()",
+    "torch.autograd.Function",
+    "ctx.save_for_backward",
+    "ctx.saved_tensors"
+  ],
+  "sections": [
+    {"id": "3.1", "title": "Why Automatic Differentiation?", "concepts": ["gradient computation", "training motivation"]},
+    {"id": "3.2", "title": "requires_grad", "concepts": ["requires_grad=True", "grad propagation", "grad_fn"]},
+    {"id": "3.3", "title": "The Computational Graph", "concepts": ["DAG", "dynamic graph", "eager execution"]},
+    {"id": "3.4", "title": ".backward()", "concepts": ["backward pass", "gradient accumulation", "zero_grad necessity"]},
+    {"id": "3.5", "title": "Multi-Variable Gradients", "concepts": ["vector inputs", "gradient argument for non-scalars"]},
+    {"id": "3.6", "title": "Detaching from the Graph", "concepts": [".detach()", ".item()", "breaking gradient flow"]},
+    {"id": "3.7", "title": "torch.no_grad() and inference_mode()", "concepts": ["inference context", "memory savings"]},
+    {"id": "3.8", "title": "Custom Autograd Functions", "concepts": ["torch.autograd.Function", "forward/backward", "save_for_backward"]}
+  ],
+  "knowledge_check": {
+    "questions": 5,
+    "problems": 4
+  },
+  "links_to": [
+    "../4. Neural Networks/README.md",
+    "../6. Training Loop/README.md"
+  ]
+}

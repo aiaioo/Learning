@@ -1,0 +1,46 @@
+{
+  "module": 5,
+  "title": "Data Pipeline",
+  "path": "Data Pipeline",
+  "prerequisites": ["2. Tensors", "4. Neural Networks"],
+  "nodes_taught": [
+    "torch.utils.data.Dataset",
+    "Dataset.__len__",
+    "Dataset.__getitem__",
+    "torch.utils.data.DataLoader",
+    "DataLoader batch_size",
+    "DataLoader shuffle",
+    "DataLoader num_workers",
+    "DataLoader pin_memory",
+    "DataLoader drop_last",
+    "torch.utils.data.random_split",
+    "torchvision.transforms.Compose",
+    "torchvision.transforms.Resize",
+    "torchvision.transforms.RandomHorizontalFlip",
+    "torchvision.transforms.ColorJitter",
+    "torchvision.transforms.ToTensor",
+    "torchvision.transforms.Normalize",
+    "torchvision.datasets.MNIST",
+    "torchvision.datasets.CIFAR10",
+    "torchvision.datasets.FashionMNIST",
+    "torchvision.datasets.ImageFolder"
+  ],
+  "sections": [
+    {"id": "5.1", "title": "Why a Data Pipeline?", "concepts": ["Dataset vs DataLoader separation of concerns"]},
+    {"id": "5.2", "title": "torch.utils.data.Dataset", "concepts": ["__len__", "__getitem__", "custom dataset"]},
+    {"id": "5.3", "title": "DataLoader", "concepts": ["batch_size", "shuffle", "num_workers", "pin_memory", "drop_last"]},
+    {"id": "5.4", "title": "Train/Val/Test Splits", "concepts": ["random_split", "separate loaders"]},
+    {"id": "5.5", "title": "torchvision.transforms", "concepts": ["Compose", "augmentation", "ToTensor", "Normalize", "train vs val transforms"]},
+    {"id": "5.6", "title": "Built-in torchvision.datasets", "concepts": ["MNIST", "CIFAR10", "download=True"]},
+    {"id": "5.7", "title": "ImageFolder", "concepts": ["directory structure", "class_to_idx"]},
+    {"id": "5.8", "title": "Custom Image Dataset from Scratch", "concepts": ["PIL.Image", "CSV-based loading", "transform in __getitem__"]}
+  ],
+  "knowledge_check": {
+    "questions": 5,
+    "problems": 4
+  },
+  "links_to": [
+    "../6. Training Loop/README.md",
+    "../7. Computer Vision/README.md"
+  ]
+}

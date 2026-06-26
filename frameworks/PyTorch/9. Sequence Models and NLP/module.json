@@ -1,0 +1,39 @@
+{
+  "module": 9,
+  "title": "Sequence Models and NLP",
+  "path": "NLP & Sequence Models",
+  "prerequisites": ["6. Training Loop"],
+  "nodes_taught": [
+    "nn.Embedding",
+    "nn.Embedding.from_pretrained",
+    "padding_idx",
+    "nn.RNN",
+    "nn.LSTM",
+    "nn.GRU",
+    "bidirectional=True",
+    "batch_first=True",
+    "hidden state h_n",
+    "cell state c_n",
+    "pack_padded_sequence",
+    "pad_packed_sequence",
+    "Character-level language model pattern",
+    "Text classification with LSTM pattern"
+  ],
+  "sections": [
+    {"id": "9.1", "title": "Working with Text", "concepts": ["tokenization", "vocabulary", "embedding"]},
+    {"id": "9.2", "title": "nn.Embedding", "concepts": ["lookup table", "from_pretrained", "padding_idx"]},
+    {"id": "9.3", "title": "nn.RNN", "concepts": ["hidden state", "input_size", "hidden_size", "num_layers", "vanishing gradient problem"]},
+    {"id": "9.4", "title": "nn.LSTM", "concepts": ["cell state", "gates", "bidirectional", "h_n shape"]},
+    {"id": "9.5", "title": "nn.GRU", "concepts": ["simplified LSTM", "fewer parameters"]},
+    {"id": "9.6", "title": "Text Classification with LSTM", "concepts": ["full architecture", "bidirectional pooling", "classifier head"]},
+    {"id": "9.7", "title": "Variable-Length Sequences", "concepts": ["padding", "pack_padded_sequence", "pad_packed_sequence"]},
+    {"id": "9.8", "title": "Character-Level Language Model", "concepts": ["next-token prediction", "autoregressive generation"]}
+  ],
+  "knowledge_check": {
+    "questions": 5,
+    "problems": 4
+  },
+  "links_to": [
+    "../10. Transformers/README.md"
+  ]
+}

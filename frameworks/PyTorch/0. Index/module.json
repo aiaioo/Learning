@@ -1,0 +1,47 @@
+{
+  "module": 0,
+  "title": "Index",
+  "description": "Course index and navigation guide for the PyTorch course",
+  "paths": [
+    {
+      "id": "A",
+      "name": "Core Workflow",
+      "modules": [1, 2, 3, 4, 6]
+    },
+    {
+      "id": "B",
+      "name": "Data Pipeline",
+      "modules": [2, 5]
+    },
+    {
+      "id": "C",
+      "name": "Computer Vision",
+      "modules": [1, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "D",
+      "name": "NLP & Sequence Models",
+      "modules": [1, 2, 3, 4, 5, 6, 9, 10]
+    },
+    {
+      "id": "E",
+      "name": "Production",
+      "modules": [1, 2, 3, 4, 5, 6, 11]
+    }
+  ],
+  "modules": [
+    {"number": 1,  "title": "Quick Start",              "folder": "1. Quick Start"},
+    {"number": 2,  "title": "Tensors",                  "folder": "2. Tensors"},
+    {"number": 3,  "title": "Autograd",                 "folder": "3. Autograd"},
+    {"number": 4,  "title": "Neural Networks",          "folder": "4. Neural Networks"},
+    {"number": 5,  "title": "Data Pipeline",            "folder": "5. Data Pipeline"},
+    {"number": 6,  "title": "Training Loop",            "folder": "6. Training Loop"},
+    {"number": 7,  "title": "Computer Vision",          "folder": "7. Computer Vision"},
+    {"number": 8,  "title": "Transfer Learning",        "folder": "8. Transfer Learning"},
+    {"number": 9,  "title": "Sequence Models and NLP",  "folder": "9. Sequence Models and NLP"},
+    {"number": 10, "title": "Transformers",             "folder": "10. Transformers"},
+    {"number": 11, "title": "Production",               "folder": "11. Production"}
+  ],
+  "external_sources": "../SOURCES.tsv",
+  "dependency_graph": "../DEPENDENCIES.md"
+}

@@ -1,0 +1,56 @@
+{
+  "module": 2,
+  "title": "Tensors",
+  "path": "Core Workflow — Data Pipeline",
+  "prerequisites": ["1. Quick Start"],
+  "nodes_taught": [
+    "torch.Tensor",
+    "torch.zeros",
+    "torch.ones",
+    "torch.full",
+    "torch.eye",
+    "torch.arange",
+    "torch.linspace",
+    "torch.rand",
+    "torch.randn",
+    "torch.randint",
+    "torch.tensor",
+    "torch.from_numpy",
+    "Tensor.shape",
+    "Tensor.dtype",
+    "Tensor.device",
+    "Tensor indexing and slicing",
+    "Boolean masking",
+    "Tensor.reshape",
+    "Tensor.view",
+    "Tensor.squeeze",
+    "Tensor.unsqueeze",
+    "Tensor.permute",
+    "torch.matmul / @",
+    "torch.dot",
+    "Tensor.sum / mean / max",
+    "Tensor.to(device)",
+    "Tensor.cuda()",
+    "Tensor.numpy()",
+    "torch.no_grad()",
+    "In-place operations (add_, fill_)"
+  ],
+  "sections": [
+    {"id": "2.1", "title": "What Is a Tensor?", "concepts": ["torch.Tensor vs numpy.ndarray", "GPU support", "gradient tracking"]},
+    {"id": "2.2", "title": "Creating Tensors", "concepts": ["torch.tensor", "factory functions", "torch.from_numpy"]},
+    {"id": "2.3", "title": "Tensor Attributes", "concepts": ["shape", "dtype", "device", "common dtypes table"]},
+    {"id": "2.4", "title": "Indexing and Slicing", "concepts": ["row/column indexing", "boolean masking"]},
+    {"id": "2.5", "title": "Reshaping", "concepts": ["reshape", "view", "squeeze", "unsqueeze", "permute", "-1 inference"]},
+    {"id": "2.6", "title": "Math Operations", "concepts": ["element-wise", "reductions", "matmul", "dot product"]},
+    {"id": "2.7", "title": "Moving Between Devices", "concepts": [".to(device)", ".cuda()", ".cpu()", ".numpy()"]},
+    {"id": "2.8", "title": "torch.no_grad()", "concepts": ["inference mode", "memory savings"]},
+    {"id": "2.9", "title": "In-place Operations", "concepts": ["_ suffix", "autograd interaction warning"]}
+  ],
+  "knowledge_check": {
+    "questions": 5,
+    "problems": 5
+  },
+  "links_to": [
+    "../3. Autograd/README.md"
+  ]
+}
